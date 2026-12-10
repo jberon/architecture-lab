@@ -6,7 +6,13 @@ The example scenario is a referral moving between systems. The guided demo walks
 
 > **Scope note:** This is a learning and portfolio project. All data is synthetic. It is not production healthcare software, it does not process patient information, and it makes no claims of compliance, real cloud deployment, or endorsement by any organization. Azure is referenced only as an optional implementation example.
 
-![Architecture Lab home page with the Start guided demo button](docs/guided-demo.jpg)
+**Step 3 — Break:** the destination system goes offline, and the referral retries with backoff instead of being lost.
+
+![Guided demo step 3: a simulated outage shows the referral retrying, attempt 3 of 4](docs/demo-break.jpg)
+
+**Step 4 — Recover:** the destination comes back, the referral is delivered, and an exact duplicate can be tested.
+
+![Guided demo step 4: after recovery the referral shows as delivered, with an option to send an exact duplicate](docs/demo-recover.jpg)
 
 Author: Joshua Beron — [joshuaberon.com](https://joshuaberon.com)
 
