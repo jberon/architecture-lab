@@ -6,6 +6,8 @@ The example scenario is a referral moving between systems. The guided demo walks
 
 > **Scope note:** This is a learning and portfolio project. All data is synthetic. It is not production healthcare software, it does not process patient information, and it makes no claims of compliance, real cloud deployment, or endorsement by any organization. Azure is referenced only as an optional implementation example.
 
+![Architecture Lab home page with the Start guided demo button](docs/guided-demo.jpg)
+
 Author: Joshua Beron — [joshuaberon.com](https://joshuaberon.com)
 
 ## What's inside
