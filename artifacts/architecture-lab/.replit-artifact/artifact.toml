@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Architecture Lab"
+description = "An interactive healthcare referral integration lab and architecture portfolio with synthetic data, failure recovery, decision records and guided learning."
+version = "1.0.0"
+id = "artifacts/architecture-lab"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23086
+
+[services.development]
+run = "pnpm --filter @workspace/architecture-lab run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/architecture-lab", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/architecture-lab/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23086"
+BASE_PATH = "/"
