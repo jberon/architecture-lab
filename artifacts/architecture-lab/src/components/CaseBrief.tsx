@@ -2,7 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export function AssumptionNotice() {
   return <p className="rounded-lg border border-amber-500/30 bg-amber-500/5 p-4 text-sm text-muted-foreground">
-    <strong className="text-foreground">Fictional case — planning assumptions only.</strong> Cedar Valley Referral Network is invented. All volumes, targets, timings, costs and estimates on these pages are assumptions, not OhioHealth facts, measured results or production commitments. This lab uses synthetic data.
+    <strong className="text-foreground">Fictional case — planning assumptions only.</strong> Cedar Valley Referral Network is invented. All volumes, targets, timings, costs and estimates on these pages are assumptions, not facts about any real organization, measured results or production commitments. This lab uses synthetic data.
   </p>;
 }
 

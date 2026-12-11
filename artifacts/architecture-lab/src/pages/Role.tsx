@@ -9,7 +9,7 @@ export default function RoleMapping() {
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Ownership & Governance</h1>
           <p className="text-muted-foreground mt-2 max-w-2xl">
-            Enterprise-wide decision rights and shared responsibilities for this fictional case—not evidence of employment, production delivery or OhioHealth endorsement.
+            Enterprise-wide decision rights and shared responsibilities for this fictional case—not evidence of employment, production delivery or endorsement by any real organization.
           </p>
         </div>
         <UserCircle className="w-12 h-12 text-primary opacity-20 hidden md:block" />
@@ -30,7 +30,7 @@ export default function RoleMapping() {
               The Architecture page translates coordinator, operations and privacy needs into REQ-01 through REQ-04, with standards, ownership and trade-offs made explicit.
             </p>
             <p>
-              These are invented stakeholder requirements for discussion, not a description of OhioHealth systems or hiring criteria.
+              These are invented stakeholder requirements for discussion, not a description of systems or hiring criteria at any real organization.
               A real engagement begins by validating workflows, risk tolerance and platform constraints with stakeholders.
             </p>
           </CardContent>

@@ -136,7 +136,7 @@ function ArchitectureComparison() {
         <AlertTitle>Illustrative Enterprise Architecture</AlertTitle>
         <AlertDescription>
           Azure is the illustrative target for the fictional enterprise case, not a claim about
-          OhioHealth or an implemented environment. AWS and Google Cloud are comparison references
+          any real organization or an implemented environment. AWS and Google Cloud are comparison references
           only; nothing is provisioned or connected here. (Docs reviewed: 2026-09-14)
         </AlertDescription>
       </Alert>

@@ -54,7 +54,7 @@ export default function Decisions() {
 
       <AssumptionNotice />
       <Card>
-        <CardHeader><CardTitle>Illustrative queue decision and comparison</CardTitle><CardDescription>Planning judgment for the fictional case, not a procurement result or OhioHealth platform recommendation.</CardDescription></CardHeader>
+        <CardHeader><CardTitle>Illustrative queue decision and comparison</CardTitle><CardDescription>Planning judgment for the fictional case, not a procurement result or a platform recommendation for any real organization.</CardDescription></CardHeader>
         <CardContent className="space-y-4 text-sm text-muted-foreground">
           <p><strong className="text-foreground">Azure Service Bus — illustrative target for enterprise review.</strong> Managed queues, dead-lettering and optional sessions/duplicate detection suit enterprise integration. Entity/tier and capacity planning remain open; broker duplicate detection still cannot make downstream side effects exactly-once. Platform ownership, identity integration and operating-model fit could outweigh switching costs, but no service is selected or connected here.</p>
           <p><strong className="text-foreground">Amazon SQS Standard — conditional comparison.</strong> A managed work queue with DLQ and low broker administration could fit one partner and modest volume. At-least-once delivery and possible reordering still make application idempotency mandatory; AWS coupling and separate outbox/audit storage remain trade-offs.</p>
