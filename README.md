@@ -29,6 +29,14 @@ Author: Joshua Beron — [joshuaberon.com](https://joshuaberon.com)
 
 The app lives in `artifacts/architecture-lab` (React + Vite + TypeScript, Tailwind, shadcn/ui). Everything runs in the browser; no backend is required for the demo.
 
+## How this was built
+
+I'm an AI product leader, not a software engineer. I decided what the simulation should teach and where it should stop, and AI coding agents wrote the code on Replit. Claude helped prepare the repository for publishing.
+
+- **The product calls.** Follow one realistic pattern end to end, a referral moving between systems, rather than tour a list of tools. Use synthetic data only and run everything in the browser, so there's nothing to sign in to and nothing real to protect. Write the tradeoffs up as decision records on the `/decisions` page.
+- **The checks.** Automated tests cover what the demo has to get right: an outage triggers exactly three retries before the referral is parked, recovery replays it, an exact duplicate is caught, and only synthetic values are accepted.
+- **What it isn't.** A learning project. It hasn't run against real systems or real traffic.
+
 ## Run locally
 
 Requires Node.js 24 and pnpm.
