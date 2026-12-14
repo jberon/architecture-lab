@@ -8,13 +8,9 @@ The example scenario is a referral moving between systems. The guided demo walks
 
 > **Scope note:** This is a learning and portfolio project. All data is synthetic. It is not production healthcare software, it does not process patient information, and it makes no claims of compliance, real cloud deployment, or endorsement by any organization. Azure is referenced only as an optional implementation example.
 
-**Step 3 — Break:** the destination system goes offline, and the referral retries with backoff instead of being lost.
+![Walkthrough of the guided demo: a referral is sent, the destination goes offline and the referral retries with backoff, it moves to a dead-letter queue, it is replayed after recovery, and an exact duplicate is caught](docs/images/walkthrough.gif)
 
-![Guided demo step 3: a simulated outage shows the referral retrying, attempt 3 of 4](docs/demo-break.jpg)
-
-**Step 4 — Recover:** the destination comes back, the referral is delivered, and an exact duplicate can be tested.
-
-![Guided demo step 4: after recovery the referral shows as delivered, with an option to send an exact duplicate](docs/demo-recover.jpg)
+<sub>A 24-second walkthrough of the live guided demo, captured screen by screen.</sub>
 
 Author: Joshua Beron — [joshuaberon.com](https://joshuaberon.com)
 
