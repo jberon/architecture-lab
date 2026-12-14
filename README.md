@@ -55,3 +55,7 @@ pnpm run typecheck
 - `artifacts/api-server` — Express API scaffold (not used by the demo)
 - `artifacts/mockup-sandbox` — component preview sandbox used during design
 - `lib/` — shared workspace packages (API spec, generated clients, database schema)
+
+## License
+
+[MIT](LICENSE)
